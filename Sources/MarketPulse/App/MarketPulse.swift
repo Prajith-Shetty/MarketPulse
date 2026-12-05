@@ -3,13 +3,11 @@
 #if canImport(SwiftUI)
 import SwiftUI
 
-public struct HelloView: View {
+public struct MarketPulseView: View {
     public init() {}
 
     public var body: some View {
-        Text("Hello, MarketPulse!")
-            .font(.title)
-            .padding()
+        StocksView()
     }
     
 }

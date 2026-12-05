@@ -5,7 +5,7 @@ import MarketPulse
 struct MarketPulseApp: App {
     var body: some Scene {
         WindowGroup {
-            HelloView()
+            MarketPulseView()
         }
     }
 }
