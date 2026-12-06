@@ -1,6 +1,6 @@
 import Foundation
 
-struct Stock: Identifiable {
+struct Stock: Identifiable, Hashable {
     let id: UUID
     let symbol: String
     let name: String
